@@ -14,12 +14,8 @@ Topics
 premium lock icon
 Companies
 You are given an integer array nums of size n.
-
 Return the minimum number of moves required to make all array elements equal.
-
 In one move, you must increment n - 1 elements of the array by 1.
-
- 
 
 Example 1:
 
