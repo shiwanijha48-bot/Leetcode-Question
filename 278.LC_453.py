@@ -7,8 +7,6 @@ class Solution:
         return moves
 
 
-
-
 '''
 453. Minimum Moves to Equal Array Elements
 Solved
