@@ -6,6 +6,9 @@ class Solution:
             moves += num - mini
         return moves
 
+
+
+
 '''
 453. Minimum Moves to Equal Array Elements
 Solved
