@@ -15,5 +15,9 @@ class Solution:
                 j -= 1    # move nums2 ptr left
             k -= 1  # move final position left
 
+
+
+
+
 #  TC -> O(m+n)
 #  SC -> O(1)
