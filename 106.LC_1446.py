@@ -1,4 +1,5 @@
 class Solution:
+    
     def maxPower(self, s: str) -> int:
         res = 1
         i = 1
@@ -9,3 +10,6 @@ class Solution:
                 i = 1
             res = max(res, i)
         return res
+
+
+
